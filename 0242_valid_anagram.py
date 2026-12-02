@@ -1,8 +1,7 @@
 """
 Leetcode 242: Valid Anagram (Easy)
-Approach: <one or two lines>
 Time  Complexity: O(n)
-Space Complexity: O(n)
+Space Complexity: O(1)
 """
 def isAnagram(s: str, t: str) -> bool:
     if len(s) != len(t):
